@@ -78,7 +78,7 @@ Key highlights of v0.2.0:
 
 | Repo | Purpose |
 |------|---------|
-| [hft-optimus](https://github.com/murtazaneuron/hft-optimus) | rig-core HFT + PEV loop |
+| [hft-optimus](https://github.com/murtazaneuron/hft-core) | rig-core HFT + PEV loop |
 | [hft-onchain](https://github.com/murtazaneuron/hft-onchain) | rig-onchain-kit + SignerContext |
 | [hft-crypto](https://github.com/murtazaneuron/hft-crypto) | ECDSA/Ed25519 + 7-exchange auth |
 | **arc-forge-defi** | **ARC Forge + sniper-bot prevention ← this repo** |
